@@ -1,0 +1,146 @@
+
+// .slide {
+//   width: 100vw;
+//   height: 80vh;
+//   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+//     url("../../public/assets/slide.jpg");
+//   background-position: center center; 
+//   background-size: cover;             
+//   background-repeat: no-repeat;
+
+//   h1 {
+//     padding: 40px 20px;
+//     font-size: 40px;
+//     text-align: center;
+//     color: white;
+//   }
+// }
+
+
+.slide {
+  width: 100vw;
+  height: 80vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("../../public/assets/slide.jpg");
+  background-size: contain;         // ✅ Shows the full image
+  background-position: center center;
+  background-repeat: no-repeat;     // ✅ No tiling
+
+
+  
+  h1 {
+    padding: 40px 20px;
+    font-size: 40px;
+    text-align: center;
+    color: white;
+  }
+}
+
+
+// .slide {
+//   width: 100vw;
+//   height: 56.25vw; // 16:9 ratio (optional)
+//   max-height: 80vh; // Don't let it go too tall
+//   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+//     url("../../public/assets/slide.jpg");
+//   background-position: center center;
+//   background-size: cover;
+//   background-repeat: no-repeat;
+
+//   h1 {
+//     padding: 40px 20px;
+//     font-size: 40px;
+//     text-align: center;
+//     color: white;
+//   }
+// }
+// @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+// .slide {
+//   width: 100vw;
+//   height: 100vh;
+//   display: flex;
+//   align-items: center;
+//   justify-content: center;
+//   position: relative;
+//   overflow: hidden;
+//   padding: 0 30px;
+//   background: 
+//     linear-gradient(to bottom, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+//     url('../../public/assets/slide.jpg');
+//   background-size: cover;
+//   background-position: center;
+//   background-repeat: no-repeat;
+
+//   &::before {
+//     content: '';
+//     position: absolute;
+//     inset: 0;
+//     background: rgba(255, 255, 255, 0.02);
+//     backdrop-filter: blur(4px);
+//     z-index: 1;
+//   }
+
+//   .content {
+//     position: relative;
+//     z-index: 2;
+//     max-width: 800px;
+//     text-align: center;
+//     color: #fff;
+//     font-family: 'Montserrat', sans-serif;
+//     animation: slideIn 2s ease-out forwards;
+//     opacity: 0;
+
+//     h1 {
+//       font-size: 3.8rem;
+//       margin-bottom: 20px;
+//       line-height: 1.2;
+//       text-shadow: 0 4px 20px rgba(0, 0, 0, 0.6);
+//     }
+
+//     p {
+//       font-size: 1.2rem;
+//       margin-bottom: 30px;
+//       color: #e0e0e0;
+//       opacity: 0.8;
+//     }
+
+//     .btn {
+//       padding: 12px 30px;
+//       background: rgba(255, 255, 255, 0.15);
+//       border: 1px solid rgba(255, 255, 255, 0.3);
+//       border-radius: 30px;
+//       color: white;
+//       font-size: 1rem;
+//       cursor: pointer;
+//       transition: all 0.3s ease;
+//       text-decoration: none;
+
+//       &:hover {
+//         background: rgba(255, 255, 255, 0.3);
+//         transform: translateY(-2px);
+//       }
+//     }
+//   }
+// }
+
+// @keyframes slideIn {
+//   from {
+//     transform: translateY(40px);
+//     opacity: 0;
+//   }
+//   to {
+//     transform: translateY(0);
+//     opacity: 1;
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .slide .content h1 {
+//     font-size: 2.4rem;
+//   }
+
+//   .slide .content p {
+//     font-size: 1rem;
+//   }
+// }

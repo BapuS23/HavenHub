@@ -1,0 +1,41 @@
+@import "../styles/variables.scss";
+@import "../styles/breakpoints.scss";
+
+.custom-calendar {
+  background-color: $lightgrey;
+  padding: 30px;
+  border-radius: 20px;
+
+  .rbc-toolbar {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    color: $blue;
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+
+  .rbc-calendar {
+    background-color: white;
+    border: 1px solid $grey;
+    border-radius: 10px;
+  }
+
+  .rbc-event {
+    background-color: $pinkred;
+    border: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 4px 6px;
+    color: white;
+  }
+
+  .rbc-today {
+    background-color: lighten($pinkred, 45%) !important;
+  }
+
+  .rbc-off-range-bg {
+    background: $lightgrey;
+  }
+}
